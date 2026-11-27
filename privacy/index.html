@@ -105,7 +105,7 @@
         <!-- ================= ENGLISH ================= -->
         <div data-i18n="en">
       <h1>Privacy Policy</h1>
-      <p class="updated">Version 1.0, last updated September 29, 2026</p>
+      <p class="updated">Version 1.0, last updated November 27, 2026</p>
 
       <h2 id="en-1">1. Who we are<a class="anchor" href="#en-1" aria-label="Link to this section">#</a></h2>
       <p>
@@ -204,6 +204,8 @@
         <li><strong>Cloudflare R2</strong>: storage for tour audio/images
           and, in a separate private store, guide verification documents
           until they've been reviewed.</li>
+        <li><strong>Cloudflare Web Analytics</strong>: visit statistics for
+          this website (see §9).</li>
         <li><strong>Sentry</strong>: error monitoring on our backend
           servers, to help us catch and fix bugs. It does not receive crash
           data from the mobile app itself.</li>
@@ -287,11 +289,19 @@
         to what's needed to operate the service.</p>
 
       <h2 id="en-9">9. Cookies and this website<a class="anchor" href="#en-9" aria-label="Link to this section">#</a></h2>
-      <p>This website does not use cookies or third-party trackers. It stores
+      <p>This website does not use cookies or advertising trackers. It stores
         your language and light/dark theme preference locally in your
         browser (via <code>localStorage</code>) so the site remembers them
-        on your next visit. Nothing is sent to a server, except the email
-        address you type into the waitlist form (see §3).</p>
+        on your next visit; those preferences are not sent to us.</p>
+      <p>To count visits and see which pages are used, we use Cloudflare Web
+        Analytics. Its script sends Cloudflare technical data about your
+        visit, such as the page address, the referring page, your browser
+        and page loading times; Cloudflare also receives your IP address as
+        part of that request. It sets no cookies, and we see only aggregated
+        figures. <em>(Legitimate interest: understanding and improving our
+        website.)</em></p>
+      <p>The only other data this website sends is the email address you
+        type into the waitlist form (see §3).</p>
 
       <h2 id="en-10">10. Changes to this policy<a class="anchor" href="#en-10" aria-label="Link to this section">#</a></h2>
       <p>We may update this policy as DescubR evolves. If we make a material
@@ -306,7 +316,7 @@
         <!-- ================= ESPAÑOL ================= -->
         <div data-i18n="es">
       <h1>Política de privacidad</h1>
-      <p class="updated">Versión 1.0, última actualización: 29 de septiembre de 2026</p>
+      <p class="updated">Versión 1.0, última actualización: 27 de noviembre de 2026</p>
 
       <h2 id="es-1">1. Quiénes somos<a class="anchor" href="#es-1" aria-label="Link to this section">#</a></h2>
       <p>
@@ -413,6 +423,8 @@
         <li><strong>Cloudflare R2</strong>: almacenamiento de audios e
           imágenes de los tours y, en un almacenamiento privado aparte, de
           los documentos de verificación de guías hasta que se revisan.</li>
+        <li><strong>Cloudflare Web Analytics</strong>: estadísticas de
+          visitas de este sitio web (ver apartado 9).</li>
         <li><strong>Sentry</strong>: monitorización de errores en nuestros
           servidores backend, para ayudarnos a detectar y corregir fallos.
           No recibe datos de fallos de la propia app móvil.</li>
@@ -504,12 +516,19 @@
         para operar el servicio.</p>
 
       <h2 id="es-9">9. Cookies y este sitio web<a class="anchor" href="#es-9" aria-label="Link to this section">#</a></h2>
-      <p>Este sitio web no utiliza cookies ni rastreadores de terceros.
+      <p>Este sitio web no utiliza cookies ni rastreadores publicitarios.
         Guarda tu preferencia de idioma y de tema claro/oscuro localmente en
         tu navegador (mediante <code>localStorage</code>) para recordarlas
-        en tu próxima visita. No se envía nada a ningún servidor, salvo el
-        correo que escribas en el formulario de la lista de espera (ver
-        apartado 3).</p>
+        en tu próxima visita; esas preferencias no se nos envían.</p>
+      <p>Para contar las visitas y saber qué páginas se usan utilizamos
+        Cloudflare Web Analytics. Su script envía a Cloudflare datos técnicos
+        de tu visita, como la dirección de la página, la página de origen, tu
+        navegador y los tiempos de carga; Cloudflare recibe además tu
+        dirección IP como parte de esa petición. No instala cookies y
+        nosotros solo vemos cifras agregadas. <em>(Interés legítimo: entender
+        y mejorar nuestro sitio web.)</em></p>
+      <p>El único otro dato que envía este sitio web es el correo que
+        escribas en el formulario de la lista de espera (ver apartado 3).</p>
 
       <h2 id="es-10">10. Cambios en esta política<a class="anchor" href="#es-10" aria-label="Link to this section">#</a></h2>
       <p>Podemos actualizar esta política a medida que DescubR evoluciona. Si
@@ -555,5 +574,6 @@
   <script src="../assets/lang.js?v=20261105"></script>
   <script src="../assets/menu.js"></script>
   <script src="../assets/theme.js?v=20261106"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "de0d5c1edc2d4169935ab7dd4ae79bac"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
