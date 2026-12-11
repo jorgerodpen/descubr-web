@@ -81,7 +81,7 @@
           <a href="#en-5">5. Account activity and guide access</a>
           <a href="#en-6">6. Discounts and pricing</a>
           <a href="#en-7">7. Payouts</a>
-          <a href="#en-8">8. VAT and self-billing</a>
+          <a href="#en-8">8. Tax details, VAT and invoices</a>
           <a href="#en-9">9. Tour ranking</a>
           <a href="#en-10">10. Changes to these terms</a>
           <a href="#en-11">11. License for your tours</a>
@@ -95,7 +95,7 @@
           <a href="#es-5">5. Actividad de la cuenta y acceso de guía</a>
           <a href="#es-6">6. Descuentos y precios</a>
           <a href="#es-7">7. Cobros</a>
-          <a href="#es-8">8. IVA y autofacturación</a>
+          <a href="#es-8">8. Datos fiscales, IVA y facturas</a>
           <a href="#es-9">9. Clasificación de los tours</a>
           <a href="#es-10">10. Cambios en estos términos</a>
           <a href="#es-11">11. Licencia sobre tus tours</a>
@@ -107,7 +107,7 @@
         <!-- ================= ENGLISH ================= -->
         <div data-i18n="en">
       <h1>Guide Terms</h1>
-      <p class="updated">Version 1.0, last updated September 29, 2026</p>
+      <p class="updated">Version 1.0, last updated December 10, 2026</p>
 
       <p>
         These Guide Terms are additional terms for anyone who becomes a
@@ -120,8 +120,14 @@
 
       <h2 id="en-1">1. Becoming a guide<a class="anchor" href="#en-1" aria-label="Link to this section">#</a></h2>
       <p>Becoming a guide is self-serve: there's no application or waiting
-        period to start. The real quality gate is the review process below,
-        which applies before any tour of yours goes live.</p>
+        period to start building tours. Before one goes live it passes the
+        review described below, and before you can sell, we check your tax
+        details (see section 8).</p>
+      <p>For now, only individuals who are resident in Spain and have a DNI
+        or NIE can sell on DescubR. Companies and people resident elsewhere
+        can't. Publishing tours doesn't make you an employee, agent or
+        partner of DescubR: you license your own work to us (see section 11)
+        and receive a share of what it sells.</p>
 
       <h2 id="en-2">2. Tour content review<a class="anchor" href="#en-2" aria-label="Link to this section">#</a></h2>
       <p>Before a tour is published, and whenever you later change its
@@ -225,6 +231,13 @@
         DescubR is the seller of record (see the next section), your
         commission and payout are both calculated on the VAT-excluded
         portion of that price, not the full amount the traveler sees.</p>
+      <p>Your share is what's left of that VAT-excluded price after our
+        commission, and it doesn't include VAT. From it we withhold 15%
+        Spanish income tax (IRPF) and pay it to the Spanish Tax Agency
+        (AEAT) in your name, so what reaches your Stripe account is your
+        share minus that 15%. We add VAT on top only in the case described
+        in section 8. We'll send you a certificate of the tax withheld each
+        January, for your income tax return.</p>
       <p>You can also choose to raise your own commission rate above the
         standard 35%, from your guide dashboard. Doing so increases how
         your tours are weighted in search ranking (see "Tour ranking"
@@ -254,29 +267,37 @@
         longer send it to your Stripe account; email us at
         hello@descubr.com to arrange payment.</p>
 
-      <h2 id="en-8">8. VAT and self-billing<a class="anchor" href="#en-8" aria-label="Link to this section">#</a></h2>
+      <h2 id="en-8">8. Tax details, VAT and invoices<a class="anchor" href="#en-8" aria-label="Link to this section">#</a></h2>
       <p>DescubR (not you) is the seller travelers buy from: we collect
         the full purchase price and are responsible for any VAT due on it.
-        Because of this, before you can receive your first payout, you'll
-        also need to complete a one-time tax status declaration in the app
-        (your country, legal name, and whether you're VAT-registered), in
-        addition to setting up Stripe payouts.</p>
-      <p>Self-billing ("autofactura") means DescubR generates the invoice
-        for your share of each sale on your behalf, instead of you
-        submitting your own. Self-billing is a standard, EU-recognized
-        arrangement once both parties agree to it, and typically less work
-        for you than issuing your own invoices per sale. If you're a VAT-registered
-        business in Spain with a number verified against VIES (the EU's
-        VAT registry), your monthly statement is a real, sequentially-numbered
-        invoice you can use for your own VAT filing, and you'll also need
-        to accept our <a href="../self-billing-agreement/">self-billing
-        agreement</a> before receiving payouts. Other guides receive an
-        informational monthly statement instead, which isn't a formal
-        invoice, and don't need to accept anything further on this front.
-        Either way, you're responsible for declaring and paying any tax
-        that applies to your own payout under your own country's rules.
-        DescubR's self-billing only covers the invoice for the transaction
-        between you and DescubR, not your personal tax obligations.</p>
+        To pay you and withhold tax correctly, we need your tax details. Your
+        legal name and address are copied from your Stripe account (change
+        them there), and you enter your DNI or NIE and, if you have one, your
+        VAT number, which must be "ES" followed by that DNI or NIE.</p>
+      <p>Our team checks that your name and DNI or NIE match before you can
+        sell. Until we approve them, your tours can't be found or bought. If
+        we can't approve them, we'll tell you why so you can correct them. If
+        your DNI, NIE or name changes, we check again, and your tours are off
+        sale until we do. You must keep these details true and up to date:
+        you're responsible for any tax, penalty or cost that false or
+        outdated details cause DescubR.</p>
+      <p>If you're registered for VAT in Spain and your number is verified in
+        VIES (the EU's VAT registry), we add 21% VAT on top of your share and
+        issue the invoice for it on your behalf ("self-billing" or
+        "autofactura"): a sequentially numbered invoice each month, which you
+        can accept or object to in the app. You must accept our
+        <a href="../self-billing-agreement/">self-billing agreement</a> before
+        you can sell. If a sale is refunded after it has been invoiced, we
+        issue a correcting invoice and email it to you.</p>
+      <p>Otherwise, no VAT is added, even if you're registered for VAT in
+        Spain but not in VIES, and you get a monthly statement of your sales
+        and the tax withheld, which isn't an invoice. To appear in VIES you
+        have to join the Spanish register of intra-EU operators (ROI).</p>
+      <p>Whether or not you're self-employed (autónomo), you're responsible
+        for any registration with the tax authorities or Social Security that
+        applies to you, and for declaring your income and paying your own
+        taxes. The 15% we withhold is a payment on account of your income tax,
+        not necessarily the whole of it.</p>
 
       <h2 id="en-9">9. Tour ranking<a class="anchor" href="#en-9" aria-label="Link to this section">#</a></h2>
       <p>When a traveler searches or browses, tours are ordered using a mix
@@ -321,7 +342,7 @@
         <!-- ================= ESPAÑOL ================= -->
         <div data-i18n="es">
       <h1>Términos para guías</h1>
-      <p class="updated">Versión 1.0, última actualización: 29 de septiembre de 2026</p>
+      <p class="updated">Versión 1.0, última actualización: 10 de diciembre de 2026</p>
 
       <p>
         Estos Términos para guías son condiciones adicionales para
@@ -335,9 +356,14 @@
 
       <h2 id="es-1">1. Convertirte en guía<a class="anchor" href="#es-1" aria-label="Link to this section">#</a></h2>
       <p>Convertirte en guía es un registro automático: no hay solicitud
-        ni periodo de espera para empezar. El verdadero filtro de calidad
-        es el proceso de revisión descrito abajo, que se aplica antes de
-        que cualquiera de tus tours se publique.</p>
+        ni periodo de espera para empezar a crear tours. Antes de publicarse,
+        cada tour pasa la revisión descrita abajo, y antes de poder vender
+        comprobamos tus datos fiscales (ver apartado 8).</p>
+      <p>De momento, solo pueden vender en DescubR las personas físicas
+        residentes en España con DNI o NIE. No pueden hacerlo las empresas ni
+        quienes residan en otro país. Publicar tours no te convierte en
+        empleado, agente ni socio de DescubR: nos cedes una licencia sobre tu
+        propia obra (ver apartado 11) y recibes una parte de lo que vende.</p>
 
       <h2 id="es-2">2. Revisión del contenido de los tours<a class="anchor" href="#es-2" aria-label="Link to this section">#</a></h2>
       <p>Antes de publicar un tour, y cada vez que después cambies su
@@ -451,6 +477,12 @@
         (ver la siguiente sección), tu comisión y tu cobro se calculan
         sobre la parte del precio sin IVA, no sobre el importe total que ve
         el viajero.</p>
+      <p>Tu parte es lo que queda de ese precio sin IVA tras nuestra
+        comisión, y no incluye IVA. Sobre ella retenemos un 15% de IRPF y lo
+        ingresamos en la Agencia Tributaria (AEAT) a tu nombre, así que a tu
+        cuenta de Stripe llega tu parte menos ese 15%. Solo sumamos IVA en el
+        caso descrito en el apartado 8. Cada enero te enviaremos el
+        certificado de retenciones para tu declaración de la renta.</p>
       <p>También puedes elegir subir tu propia comisión por encima del
         35% estándar, desde tu panel de guía. Hacerlo aumenta el peso de
         tus tours en la clasificación de búsqueda (ver "Clasificación de
@@ -482,31 +514,40 @@
         pendiente, ya no podremos enviarlo a tu cuenta de Stripe;
         escríbenos a hello@descubr.com para acordar el pago.</p>
 
-      <h2 id="es-8">8. IVA y autofacturación<a class="anchor" href="#es-8" aria-label="Link to this section">#</a></h2>
+      <h2 id="es-8">8. Datos fiscales, IVA y facturas<a class="anchor" href="#es-8" aria-label="Link to this section">#</a></h2>
       <p>DescubR (y no tú) es quien vende a los viajeros: cobramos el
         precio íntegro de la compra y somos responsables del IVA
-        correspondiente. Por eso, antes de recibir tu primer cobro, también
-        deberás completar en la app una declaración de estado fiscal única
-        (tu país, tu nombre legal y si estás dado de alta en el IVA),
-        además de configurar los cobros de Stripe.</p>
-      <p>La autofacturación significa que DescubR emite la factura de tu
-        parte de cada venta en tu nombre, en lugar de que tú envíes la
-        tuya propia. La autofacturación es un mecanismo estándar y
-        reconocido en la UE una vez que ambas partes lo acuerdan, y
-        normalmente menos trabajo para ti que emitir tu propia factura por
-        cada venta. Si eres un autónomo o
-        empresa dado de alta en el IVA en España con un número verificado
-        con VIES (el registro de IVA de la UE), tu extracto mensual es una
-        factura real, numerada secuencialmente, que puedes usar en tu
-        propia declaración de IVA, y también deberás aceptar nuestro
+        correspondiente. Para pagarte y retener impuestos correctamente
+        necesitamos tus datos fiscales. Tu nombre legal y tu dirección se
+        copian de tu cuenta de Stripe (cámbialos allí), y tú introduces tu DNI
+        o NIE y, si lo tienes, tu número de IVA, que debe ser "ES" seguido de
+        ese DNI o NIE.</p>
+      <p>Nuestro equipo comprueba que tu nombre y tu DNI o NIE coinciden antes
+        de que puedas vender. Hasta que los aprobemos, tus tours no se pueden
+        encontrar ni comprar. Si no podemos aprobarlos, te diremos por qué
+        para que los corrijas. Si cambia tu DNI, NIE o nombre, volvemos a
+        comprobarlos, y tus tours dejan de venderse hasta entonces. Debes
+        mantener estos datos veraces y actualizados: respondes de cualquier
+        impuesto, sanción o coste que unos datos falsos o desactualizados
+        causen a DescubR.</p>
+      <p>Si estás dado de alta en el IVA en España y tu número está verificado
+        en VIES (el registro de IVA de la UE), sumamos un 21% de IVA a tu
+        parte y emitimos en tu nombre la factura correspondiente
+        (autofactura): una factura mensual, numerada correlativamente, que
+        puedes aceptar u objetar en la app. Debes aceptar nuestro
         <a href="../self-billing-agreement/">acuerdo de autofacturación</a>
-        antes de recibir cobros. El resto de guías reciben en su lugar un
-        extracto mensual informativo, que no es una factura formal, y no
-        necesitan aceptar nada más en este sentido. En cualquier caso, eres
-        responsable de declarar y pagar cualquier impuesto aplicable a tu
-        propio cobro según la normativa de tu país. La autofacturación de
-        DescubR solo cubre la factura de la operación entre tú y DescubR,
-        no tus propias obligaciones fiscales.</p>
+        antes de poder vender. Si una venta se reembolsa después de haberse
+        facturado, emitimos una factura rectificativa y te la enviamos por
+        email.</p>
+      <p>En caso contrario no se suma IVA, aunque estés dado de alta en el
+        IVA en España pero no en VIES, y recibes un extracto mensual de tus
+        ventas y de las retenciones, que no es una factura. Para aparecer en
+        VIES tienes que darte de alta en el Registro de Operadores
+        Intracomunitarios (ROI).</p>
+      <p>Seas o no autónomo, eres responsable de las altas en Hacienda o en la
+        Seguridad Social que te correspondan, y de declarar tus ingresos y
+        pagar tus impuestos. El 15% que retenemos es un pago a cuenta de tu
+        IRPF, no necesariamente el impuesto completo.</p>
 
       <h2 id="es-9">9. Clasificación de los tours<a class="anchor" href="#es-9" aria-label="Link to this section">#</a></h2>
       <p>Cuando un viajero busca o explora, los tours se ordenan según una
